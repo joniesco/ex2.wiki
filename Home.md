@@ -1,6 +1,6 @@
 Welcome to the catch_pokimon game wiki!!!
 
-![](https://en.wikipedia.org/wiki/Pok%C3%A9mon#/media/File:International_Pok%C3%A9mon_logo.svg)   
+![](https://ibb.co/qJVbbHn)
 
 ****# **About the game:****
 This game is a algorithmic game whitch uses some algorithims like shortest path and "load" on directed-weighted graphs.
@@ -9,7 +9,7 @@ The main goal of the game is to get the highest score which means how much "valu
 
 about the algorithms:
  an example for a movement during the game
-https://ibb.co/HhthVn3
+![](https://ibb.co/HhthVn3)
 
 **initilize **
 
@@ -21,30 +21,31 @@ After our agents ate there first Pokémon's they will go and look for there next
  **end of the game **
 -	After 30/60 seconds the  game will over and the server will tell us how much points we got - calculating how much Pokémon's we collect (by there values)
 
-Scores we got:
-score	level
-147	0
-526	1
-275	2
-7785	3
-236	4
-686	5
-79	6
-387	7
-166	8
-534	9
-210	10
-1024	11
-79	12
-259	13
-134	14
-349	15
-147	16
-790	17
-40	18
-259	19
-134	20
-173	21
-137	22
-466	23
+
+ Scores we got:
+ score	
+0. 147	
+1. 526	
+2. 275	
+3. 7785	
+4. 236	
+5. 686	
+6. 79	
+7. 387	
+8. 166	
+9. 534	
+10. 210	
+11. 1024	
+12. 79	
+13. 259	
+14. 134	
+15. 349	
+16. 147	
+17. 790	
+18. 40	
+19. 259	
+20. 134	
+21. 173	
+22. 137	
+23. 466	
 
