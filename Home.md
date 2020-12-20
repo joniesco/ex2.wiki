@@ -1,6 +1,6 @@
 Welcome to the catch_pokimon game wiki!!!
 
-![](https://ibb.co/qJVbbHn)
+![pokemon](https://ibb.co/qJVbbHn)
 
 ****# **About the game:****
 This game is a algorithmic game whitch uses some algorithims like shortest path and "load" on directed-weighted graphs.
@@ -9,7 +9,7 @@ The main goal of the game is to get the highest score which means how much "valu
 
 about the algorithms:
  an example for a movement during the game
-![](https://ibb.co/HhthVn3)
+![game](https://ibb.co/HhthVn3)
 
 **initilize **
 
